@@ -5,7 +5,7 @@ font-size = 14
 font-feature = liga
 
 window-width = 100
-window-height = 30
+window-height = 32
 
 window-padding-x = 10
 window-padding-y = 10
@@ -18,3 +18,5 @@ cursor-style = bar
 cursor-style-blink = false
 
 keybind = ctrl+enter=unbind
+
+async-backend = epoll
